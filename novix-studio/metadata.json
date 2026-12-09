@@ -1,0 +1,6 @@
+{
+  "name": "NOVIX Studio",
+  "description": "Ideas become experiences. Mobile-first AI Landing Page creation studio with live preview, code inspection, and standalone ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
